@@ -1,0 +1,3 @@
+The `<prop>` tag is going to be how you define props in your theme, and though there are many attributes, don't get overwelmed! It's fairly simple once you break it down! The available attributes are as follows:
+* `id` The id for your asset. This is what will be used to find your file; If this is a single state prop, make sure to add a `.swf`, for props with multiple states, don't include a file ending and refer to the multi-state guide for further instructions.
+* `name` Your prop's name. Type whatever you like, so long as it abides by XML standards, it is an allowed value.
