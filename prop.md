@@ -2,7 +2,7 @@ The `<prop>` tag is going to be how you define props in your theme, and though t
 ## Mandatory Attributes
 * `id` The id for your asset. This is what will be used to find your file; If this is a single state prop, make sure to add a `.swf`, for props with multiple states, don't include a file ending and refer to the multi-state guide for further instructions.
 * `name` Your prop's name. Type whatever you like, so long as it abides by XML standards, it is an allowed value.
-* `enable` If the prop will show up in menus. If you remove props, it's likely better to set this to 'F' (false) instead of commenting out the assets for backwards compatibility. (Available options are 'T' (true) or 'F' (false))
+* `enable` If the prop will show up in menus. If you remove props, it's likely better to set this to 'N' (false) instead of commenting out the assets for backwards compatibility. (Available options are 'Y' (true) or 'N' (false))
 ## Optional Attributes
 * `holdable` If the prop can be held. Available options are '1' (true) or '0' (false). Default is false.
 * `placeable` If the prop can be placed. Available options are '1' (true) or '0' (false). Default is true.
