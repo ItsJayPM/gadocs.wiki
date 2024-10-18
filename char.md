@@ -17,9 +17,9 @@ The `<char>` tag is 100% one of the more difficult tags to master, due to it's u
 <char id="my_new_char" name="My New Char" thumb="standing.swf" facing="left" default="standing.swf" motion="walk.swf" enable="Y" aid="57239">
 </char>
 ```
-#Adding Actions
+# Adding Actions
 tba
-#Adding Categories
+# Adding Categories
 tba
-#Adding Facial Expressions
+# Adding Facial Expressions
 tba
