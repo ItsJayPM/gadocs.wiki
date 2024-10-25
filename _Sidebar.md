@@ -1,6 +1,6 @@
 ## [Creating a theme](theme.xml)
 * ### [Characters](char)
-  * ### [Actions + Motions](action)
+  * ### [Actions + Motions](char#adding-actions)
   * ### [Facial Expressions](facial)
 * ### [Props](prop)
   * ### [Multistate Props](Multistate%20Props)
