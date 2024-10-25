@@ -1,7 +1,7 @@
 ## [Creating a theme](theme.xml)
 * ### [Characters](char)
   * ### [Actions + Motions](char#adding-actions)
-  * ### [Facial Expressions](facial)
+  * ### [Facial Expressions](char#adding-facial-expressions)
 * ### [Props](prop)
   * ### [Multistate Props](Multistate%20Props)
 * ### [Effects](effect)
