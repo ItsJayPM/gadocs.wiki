@@ -16,9 +16,9 @@
 ### [Deprecated Features](Deprecated%20Features)
 
 # Asset Creation
-* ### [The Basics](https://github.com/ItsJayPM/gadocs/wiki/asset_creation/The%20Basics)
-* ### [Creating Theme Assets](https://github.com/ItsJayPM/gadocs/wiki/asset_creation/Normal%20Themes)
-* ### [Creating CC Theme Assets](https://github.com/ItsJayPM/gadocs/wiki/asset_creation/CC%20Themes)
+* ### [The Basics](The%20Basics)
+* ### [Creating Theme Assets](Normal%20Themes)
+* ### [Creating CC Theme Assets](CC%20Themes)
 
 
 
