@@ -10,7 +10,6 @@ The `<char>` tag is 100% one of the more difficult tags to master, due to it's u
 ## Optional Attributes
 * `facing` Determines which direction the prop spawns. Available options are 'left' and 'right'. Default is left.
 * `aid` Intended to be a unique integer to represent the asset/action... however GoAnimate tended to get lazy with these, and they are useless for most cases. Was for GoAnimate4Schools censorship and not much else.
-* `handstyle` While this attribute is infact technically optional, if it is a hand prop it should **absolutely** also be present. This specifies what hand pose will be used in the case of it being held, if not specified, the hand will simply disappear on themes compatible with this feature. I believe the acceptable values are 'nochange', 'replace', 'flat', 'stick' and 'gun', though there may be more.
 ## Example 
 ```xml
 <!-- A character definition, ready to fill with actions! -->
