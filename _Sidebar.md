@@ -16,7 +16,7 @@
 ### [Deprecated Features](Deprecated-Features)
 
 # Asset Creation
-* ### [The Basics](The%20Basics)
+* ### [The Basics](The-Basics)
 * ### [Creating Theme Assets](Normal-Themes)
 * ### [Creating CC Theme Assets](CC-Themes)
 
