@@ -38,7 +38,7 @@ Now  that we've done that, lets look at a potential character correctly implemen
 ```xml
 <char id="my_new_char" name="My New Char" thumb="standing.swf" facing="left" default="standing.swf" motion="walk.swf" enable="Y" aid="57239">
  <action id="standing.swf" name="Stand" enable="Y" totalframe="32" aid="123456"/>
- <action id="walk.swf" name="Walk" enable="Y" totalframe="32" aid="123457"/>
+ <motion id="walk.swf" name="Walk" enable="Y" totalframe="32" aid="123457"/>
 </char>
 ```
 # Adding Categories
@@ -46,7 +46,7 @@ So, you created a lot of actions. Now they all look like a mess! How can we sort
 ```xml
 <char id="my_new_char" name="My New Char" thumb="standing.swf" facing="left" default="standing.swf" motion="walk.swf" enable="Y" aid="57239">
  <action id="standing.swf" name="Stand" enable="Y" totalframe="32" aid="123456"/>
- <action id="walk.swf" name="Walk" enable="Y" totalframe="32" aid="123457"/>
+ <motion id="walk.swf" name="Walk" enable="Y" totalframe="32" aid="123457"/>
  <category name="Fear">
   <action id="scared.swf" name="Scared" enable="Y" totalframe="32" aid="123458"/>
   <action id="really_scared.swf" name="Really Scared" enable="Y" totalframe="32" aid="123459"/>
@@ -71,7 +71,7 @@ So.. Let's see our final character XML, using all features.
 ```xml
 <char id="my_new_char" name="My New Char" thumb="standing.swf" facing="left" default="standing.swf" motion="walk.swf" enable="Y" aid="57239">
  <action id="standing.swf" name="Stand" enable="Y" totalframe="32" aid="123456"/>
- <action id="walk.swf" name="Walk" enable="Y" totalframe="32" aid="123457"/>
+ <motion id="walk.swf" name="Walk" enable="Y" totalframe="32" aid="123457"/>
  <category name="Fear">
   <action id="scared.swf" name="Scared" enable="Y" totalframe="32" aid="123458"/>
   <action id="really_scared.swf" name="Really Scared" enable="Y" totalframe="32" aid="123459"/>
